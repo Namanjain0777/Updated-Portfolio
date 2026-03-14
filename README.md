@@ -1,5 +1,3 @@
-https://www.wallofportfolios.in/portfolios/advait-shripad-ramdasi/
-
 # Naman Jain | Portfolio
 
 A personal portfolio website showcasing backend development projects, skills, and professional experience.
